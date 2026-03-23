@@ -1,0 +1,29 @@
+{
+  "name": "lottery-interview",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "vitest",
+    "test:phase1": "vitest phase1",
+    "test:phase2": "vitest phase2",
+    "test:phase3": "vitest phase3",
+    "test:phase4": "vitest phase4",
+    "test:phase1-sol": "vitest phase1-sol",
+    "test:phase2-sol": "vitest phase2-sol",
+    "test:phase3-sol": "vitest phase3-sol",
+    "test:phase4-sol": "vitest phase4-sol",
+    "test:watch": "vitest --watch",
+    "test:ui": "vitest --ui",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "vitest": "^4.0.17"
+  }
+}

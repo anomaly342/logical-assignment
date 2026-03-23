@@ -1,0 +1,41 @@
+{
+  "userId": "user_001",
+  "balance": 10000,
+  "tickets": [
+    {
+      "id": "ticket_001",
+      "number": "812519",
+      "userId": "user_001",
+      "purchaseDate": "2024-01-15T10:00:00Z",
+      "status": "active"
+    },
+    {
+      "id": "ticket_002",
+      "number": "123447",
+      "userId": "user_001",
+      "purchaseDate": "2024-01-15T10:05:00Z",
+      "status": "active"
+    },
+    {
+      "id": "ticket_003",
+      "number": "812519",
+      "userId": "user_001",
+      "purchaseDate": "2024-01-15T10:10:00Z",
+      "status": "active"
+    },
+    {
+      "id": "ticket_004",
+      "number": "999999",
+      "userId": "user_001",
+      "purchaseDate": "2024-01-15T10:15:00Z",
+      "status": "active"
+    },
+    {
+      "id": "ticket_005",
+      "number": "456123",
+      "userId": "user_001",
+      "purchaseDate": "2024-01-15T10:20:00Z",
+      "status": "active"
+    }
+  ]
+}

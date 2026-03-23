@@ -1,0 +1,44 @@
+[
+  {
+    "id": "first-prize",
+    "type": "first",
+    "pattern": "812519",
+    "amount": 6000000,
+    "description": "รางวัลที่ 1"
+  },
+  {
+    "id": "last2",
+    "type": "last2",
+    "pattern": "****47",
+    "amount": 2000,
+    "description": "รางวัลเลขท้าย 2 ตัว"
+  },
+  {
+    "id": "last3-a",
+    "type": "last3",
+    "pattern": "***519",
+    "amount": 4000,
+    "description": "รางวัลเลขท้าย 3 ตัว (ชุดที่ 1)"
+  },
+  {
+    "id": "last3-b",
+    "type": "last3",
+    "pattern": "***123",
+    "amount": 4000,
+    "description": "รางวัลเลขท้าย 3 ตัว (ชุดที่ 2)"
+  },
+  {
+    "id": "front3-a",
+    "type": "front3",
+    "pattern": "812***",
+    "amount": 4000,
+    "description": "รางวัลเลขหน้า 3 ตัว (ชุดที่ 1)"
+  },
+  {
+    "id": "front3-b",
+    "type": "front3",
+    "pattern": "456***",
+    "amount": 4000,
+    "description": "รางวัลเลขหน้า 3 ตัว (ชุดที่ 2)"
+  }
+]

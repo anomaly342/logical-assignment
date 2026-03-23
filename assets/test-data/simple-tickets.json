@@ -1,0 +1,59 @@
+[
+  {
+    "number": "812519",
+    "description": "รางวัลที่ 1 (wins all 4 prize types)",
+    "expectedPrizes": [
+      "first-prize",
+      "last3-a",
+      "front3-a"
+    ],
+    "expectedTotal": 6010000
+  },
+  {
+    "number": "123447",
+    "description": "เลขท้าย 2 ตัว only",
+    "expectedPrizes": [
+      "last2"
+    ],
+    "expectedTotal": 2000
+  },
+  {
+    "number": "999519",
+    "description": "เลขท้าย 3 ตัว only",
+    "expectedPrizes": [
+      "last3-a"
+    ],
+    "expectedTotal": 4000
+  },
+  {
+    "number": "812000",
+    "description": "เลขหน้า 3 ตัว only",
+    "expectedPrizes": [
+      "front3-a"
+    ],
+    "expectedTotal": 4000
+  },
+  {
+    "number": "456123",
+    "description": "เลขหน้า 3 + เลขท้าย 3",
+    "expectedPrizes": [
+      "front3-b",
+      "last3-b"
+    ],
+    "expectedTotal": 8000
+  },
+  {
+    "number": "000047",
+    "description": "Leading zeros, เลขท้าย 2 ตัว",
+    "expectedPrizes": [
+      "last2"
+    ],
+    "expectedTotal": 2000
+  },
+  {
+    "number": "999999",
+    "description": "Losing ticket",
+    "expectedPrizes": [],
+    "expectedTotal": 0
+  }
+]
